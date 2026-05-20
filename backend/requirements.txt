@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-core
+typing-extensions
+pydantic
+mcp
+python-dotenv

@@ -1,0 +1,19 @@
+[project]
+name = "medical-multi-agent-backend"
+version = "0.1.0"
+description = "Backend FastAPI et LangGraph pour un workflow medical academique."
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langgraph",
+    "langchain",
+    "langchain-core",
+    "typing-extensions",
+    "pydantic",
+    "mcp",
+    "python-dotenv",
+]
+
+[tool.setuptools]
+packages = ["app", "app.nodes", "app.tools"]
